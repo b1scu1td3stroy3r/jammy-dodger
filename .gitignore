@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+env/
+*.class
+*.jar
+target/
+bin/
+.project
+.classpath
+.settings/
