@@ -36,7 +36,7 @@ def check_file(file_path: str):
     console.print("\n[dim]Analysis complete.[/dim]\n")
 
 def main():
-    parser = argparse.ArgumentParser(description="JammyDodger - Java Deserialisation & CTF Exploit Helper")
+    parser = argparse.ArgumentParser(description="JammyDodger - Java serialisation stream checker")
     parser.add_argument("-f", "--file", required=True, help="Path to serialized file/payload to inspect")
     args = parser.parse_args()
 
